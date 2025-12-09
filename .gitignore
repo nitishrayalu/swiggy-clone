@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+*.tfvars
+
+# Node.js
+node_modules/
+build/
+coverage/
+
+# Misc
+.DS_Store
+.env
